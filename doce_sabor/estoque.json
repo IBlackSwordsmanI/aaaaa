@@ -1,0 +1,18 @@
+{
+    "leite": {
+        "qtd": 12.2,
+        "unidade": "L"
+    },
+    "arroz": {
+        "qtd": 2.4,
+        "unidade": "un"
+    },
+    "agua": {
+        "qtd": 12.0,
+        "unidade": "kg"
+    },
+    "0,1": {
+        "qtd": 0.1,
+        "unidade": "kg"
+    }
+}
